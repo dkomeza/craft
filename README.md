@@ -1,19 +1,24 @@
-# craft
+# Craft
 
-A portable AI-assisted development workflow framework: engineering principles,
-skills, workflow definitions and a small CLI for coordinating work across
-agent sessions and tools.
+What should we do with the time AI saves us?
 
-**Status:** design stage. The documents below were moved here from
-[Diffinitely](https://github.com/dkomeza/diffinitely), which remains an
-independent GitHub PR reviewer and the first project we plan to test the
-workflow on.
+Craft explores how to build products that do a few important things
+exceptionally well. The goal is a product people love using and software
+its owner can understand, trust and change.
 
-## Design documents
+**Start with the [Craft manifesto](MANIFEST.md).** It sets out ten
+principles for discussion. Our [engineering philosophy](docs/engineering-philosophy.md)
+explains the reasoning behind them through examples.
 
-- [What should we do with the time AI saves us?](docs/ai-development-stack.md) —
-  design discussion on how vision, specification, planning, verification,
-  simplification and review fit together.
-- [Portable development workflows](docs/portable-development-workflows.md) —
-  proposal for sharing skills and coordinating work across agent sessions
-  and hosts via a small CLI.
+## Where the ideas came from
+
+- [What should we do with the time AI saves us?](docs/ai-development-stack.md)
+  follows a disappearing pull request review from the author's report
+  through specification, design, testing, simplification and review.
+- [Portable development workflows](docs/portable-development-workflows.md)
+  explores how people and agents could carry decisions and evidence
+  between sessions and tools.
+
+Both discussions began in [Diffinitely](https://github.com/dkomeza/diffinitely),
+an independent GitHub PR reviewer and the proposed first place to try
+these ideas.
