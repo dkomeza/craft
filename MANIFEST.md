@@ -92,3 +92,8 @@ We take extra care where mistakes are costly, uncertainty is high or
 recovery is hard. Every step, document and tool should help us avoid a
 mistake or understand something that matters. When it stops earning the
 time it takes, we simplify it or take it away.
+
+This manifesto is never finished. We keep the principles that prove
+useful in real work. When following one in good faith leads us astray,
+we revise it or let it go. We keep the example that changed our minds
+and check whether we make a better decision next time.
