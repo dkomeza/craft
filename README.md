@@ -6,7 +6,7 @@ Craft explores how to build products that do a few important things
 exceptionally well. The goal is a product people love using and software
 its owner can understand, trust and change.
 
-**Start with the [Craft manifesto](MANIFEST.md).** It sets out ten
+**Start with the [Craft manifesto](MANIFEST.md).** It sets out eleven
 principles for discussion. Our [engineering philosophy](docs/engineering-philosophy.md)
 explains the reasoning behind them through examples.
 
@@ -22,3 +22,9 @@ explains the reasoning behind them through examples.
 Both discussions began in [Diffinitely](https://github.com/dkomeza/diffinitely),
 an independent GitHub PR reviewer and the proposed first place to try
 these ideas.
+
+## Skills
+
+- [shape](skills/shape/SKILL.md) — check a request's premise against the
+  codebase, agree on observable examples and open decisions, and compare
+  the smallest viable approaches before editing code.

@@ -17,6 +17,15 @@ products for real work. Where do they hesitate, repeat themselves or go
 looking for reassurance that something worked? We leave good ideas out
 to give those moments the care they deserve.
 
+## Question the premise
+
+Even a direct instruction can contain a guess. We can know exactly what
+we want and be wrong about how to get it. We check the proposed change
+against the goal, whoever suggested it. If we see how it could miss
+that goal or break another promise, we speak up before we build. We
+show what would happen, explain what we'd do instead and listen for
+what we've missed.
+
 ## Separate assumptions from decisions
 
 An assumption repeated in the plan, code, tests and documentation is
