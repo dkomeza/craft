@@ -19,6 +19,9 @@ explains the reasoning behind them through examples.
   explores how people and agents could carry decisions and evidence
   between sessions and tools.
 
+The [roadmap](docs/roadmap.md) turns both notes into an ordered plan:
+what to try next, what each step should teach us and what can wait.
+
 Both discussions began in [Diffinitely](https://github.com/dkomeza/diffinitely),
 an independent GitHub PR reviewer and the proposed first place to try
 these ideas.
