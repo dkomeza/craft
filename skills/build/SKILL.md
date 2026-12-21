@@ -1,6 +1,6 @@
 ---
 name: build
-description: Implement a feature, bug fix, or code change with Craft standards. Use when writing code, tests, and a per-change simplification pass — either after shaping a change or directly on a clear request.
+description: Implement a code change whose behaviour and approach are already settled or clear, with behaviour-first tests and a per-change simplification pass. Use after shaping or once open decisions are resolved; prefer shaping first when behaviour is unclear, trade-offs are open, or a proposed fix needs checking.
 ---
 
 # Build a change
@@ -74,8 +74,8 @@ Passing tests only earn confidence when they would fail on plausible
 mistakes.
 
 - For each important rule you added or changed, ask: *what plausible
-  wrong implementation or shortcut would still stay green if this test
-  were missing?*
+  wrong implementation or shortcut would the current tests still let
+  through?*
 - For high-risk rules or regressions, deliberately try a plausible mistake
   (such as weakening the new guard, moving it past the dangerous boundary,
   or taking an overly broad shortcut), confirm the relevant test fails for
