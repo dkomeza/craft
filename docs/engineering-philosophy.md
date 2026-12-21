@@ -55,6 +55,27 @@ case, a case where the answer should change and a failure somebody would
 care about. An example that provokes disagreement before we write code
 has already done useful work.
 
+### Question the premise
+
+Imagine the developer adds a suggestion to the
+[report of the disappearing review](ai-development-stack.md#one-change-from-intent-to-review).
+
+> Move the label check to the start of the new review job so an
+> unrelated label can't interrupt my review.
+
+An agent that has traced the [scheduler](ai-development-stack.md#where-the-decision-belongs)
+knows something the developer may have missed. The most useful time to
+share it is before writing the patch.
+
+> By the time the new job starts, the queue may already have cancelled
+> your review. If the new job exits immediately, you're still left
+> without a result. I'd check whether the label and changed files
+> qualify before submitting the job.
+
+The developer might reply, “That customer still runs the old scheduler.”
+Now we have a reason to check our own assumption. Trace the version they
+run. If their suggestion holds up, say so and proceed.
+
 ### Keep decisions in the hands of the people who own them
 
 An AI agent can guess how a failure should be handled, implement it, test
