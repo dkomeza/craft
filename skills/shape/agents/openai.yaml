@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shape a change"
+  short_description: "Check the premise, examples and smallest approach before coding"
+  default_prompt: "Use $shape to check the premise, examples and approach before editing code."
