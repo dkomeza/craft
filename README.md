@@ -28,3 +28,6 @@ these ideas.
 - [shape](skills/shape/SKILL.md) — check a request's premise against the
   codebase, agree on observable examples and open decisions, and compare
   the smallest viable approaches before editing code.
+- [build](skills/build/SKILL.md) — implement an agreed change cleanly,
+  prove tests catch plausible mistakes, simplify what you built, and
+  hand back evidence the owner can trust.
