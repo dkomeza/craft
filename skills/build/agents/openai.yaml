@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build a change"
+  short_description: "Implement cleanly, prove tests catch mistakes, and simplify before finishing"
+  default_prompt: "Use $build to implement the change cleanly, verify the tests catch plausible mistakes, and simplify before finishing."
