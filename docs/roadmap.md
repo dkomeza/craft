@@ -34,12 +34,19 @@ next step, even if that means changing this plan.
 **Current focus: [milestone 1](#1-try-shape-and-build-on-a-real-change)
 and [D1](#d1-build-a-replay-set).** They don't depend on each other.
 
+Milestone 1 has its [first trial](trials/2026-12-22-shape-and-build.md).
+It led us to rewrite `build` around how code should look, and to
+[test whether it copies bad patterns](trials/2026-12-22-copied-patterns.md).
+Three things keep the milestone open: Codex hasn't made the change without
+stopping or breaking something, the new `build` needs a change with real
+design choices, and the owner hasn't tried explaining the fix yet.
+
 | Piece                                                   | Status                      |
 | ------------------------------------------------------- | --------------------------- |
 | [Manifesto](../MANIFEST.md)                             | Draft                       |
 | [Engineering philosophy](engineering-philosophy.md)     | Draft                       |
-| [`shape`](../skills/shape/SKILL.md) skill               | Written, no recorded trial  |
-| [`build`](../skills/build/SKILL.md) skill               | Written, no recorded trial  |
+| [`shape`](../skills/shape/SKILL.md) skill               | Tried and revised           |
+| [`build`](../skills/build/SKILL.md) skill               | Rewritten, early trial      |
 | Everything below                                        | Not started                 |
 
 ## At a glance
@@ -162,8 +169,11 @@ definitions live.
 
 **Build.** Plugins that package the same skills for each host. A one-time
 setup that points the skills at the project's own vision, constraints,
-decisions and test commands, and adds the standing instruction. Install it
-in Diffinitely first.
+decisions and test commands, and adds the standing instruction. Setup also
+looks for bad patterns the code already repeats and, once the owner agrees,
+adds a line to the project's guidance for each one. A
+[trial](trials/2026-12-22-copied-patterns.md) found that agents copy them
+otherwise. Install it in Diffinitely first.
 
 **Trial.** Use it for ordinary work in Diffinitely in both hosts. Count
 how often the workflow starts unprompted, how often it gets in the way and
