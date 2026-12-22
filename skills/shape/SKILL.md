@@ -54,6 +54,9 @@ not refer back to code traces from the Premise check.
   changes, and a failure or plausible shortcut worth catching. Express
   outcomes as what the user or caller observes; mark any outcome that
   depends on an open decision rather than baking your preference in.
+  Before you say something happens today or stays the same, trace it in
+  the code. If the code does something else, treat the difference as an
+  open decision.
 - **Facts, assumptions, and open decisions.**
   - Cite sources for settled facts and prior decisions (docs, issue, owner
     message, observed behaviour).
@@ -73,6 +76,10 @@ above:
 - **Where the decision has consequences.** Identify the boundary where
   acting too late or in the wrong place causes harm, and where the rule
   belongs so maintainers only change it once.
+- **What the rule needs there.** Check that the code at that boundary can
+  get every input the rule depends on. Name any lookup or dependency the
+  change must add and say what happens if it fails, so approving the
+  approach covers them too.
 - **Smallest viable design.** Prefer the clearest direct edit over a new
   abstraction unless a rule is actively drifting across call sites or a
   weak boundary makes a costly mistake easy to express. State what you are
