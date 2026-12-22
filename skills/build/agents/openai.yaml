@@ -1,4 +1,4 @@
 interface:
   display_name: "Build a change"
-  short_description: "Implement a settled change with tests and simplification"
-  default_prompt: "Use $build to implement the change cleanly, verify the tests catch plausible mistakes, and simplify before finishing."
+  short_description: "Write code that is easy to review and easy to change"
+  default_prompt: "Use $build to implement the change with code that is easy to review and extend, tests that catch plausible mistakes, and a final pass over your own diff."
