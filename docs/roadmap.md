@@ -37,9 +37,17 @@ and [D1](#d1-build-a-replay-set).** They don't depend on each other.
 Milestone 1 has its [first trial](trials/2026-12-22-shape-and-build.md).
 It led us to rewrite `build` around how code should look, and to
 [test whether it copies bad patterns](trials/2026-12-22-copied-patterns.md).
-Three things keep the milestone open: Codex hasn't made the change without
-stopping or breaking something, the new `build` needs a change with real
-design choices, and the owner hasn't tried explaining the fix yet.
+A [third trial](trials/2026-12-23-pr-reading-page.md) used a real feature,
+a page for reading PRs. It led to two changes in `shape`, but wasn't a fair
+test of `build`.
+
+Antigravity has replaced Codex as our second tool. Three things keep the
+milestone open:
+
+- `build` needs a fair test on a change with real design choices. Next, a
+  fresh session makes the next change to the reading page.
+- Antigravity hasn't built anything with the skills yet.
+- The owner hasn't tried explaining a finished change yet.
 
 | Piece                                                   | Status                      |
 | ------------------------------------------------------- | --------------------------- |
@@ -71,7 +79,8 @@ session, before we build anything around them?
   [label fix](https://github.com/dkomeza/diffinitely/pull/15) in a
   disposable checkout. Give the agent only the author's report. Keep the
   fix, the PR discussion and the later tests out of its inputs.
-- Run `shape`, then `build`, in one Claude Code session. Repeat in Codex.
+- Run `shape`, then `build`, in one Claude Code session. Repeat in a second
+  tool. That was Codex at first and is now Antigravity.
 - Ask both tools for a typo-sized change to see whether the skills get out
   of the way.
 
@@ -131,7 +140,7 @@ What goes wrong when nothing enforces the process?
 
 **Trial.** Replay the label bug as issue 42.
 
-- Specify in Claude Code, close it and continue in Codex the next day.
+- Specify in Claude Code, close it and continue in Antigravity the next day.
 - Interrupt a stage partway through and resume it.
 - Change an agreed example mid-run.
 - Make an ordinary "fix this bug" request and see whether `develop` starts
@@ -187,6 +196,10 @@ This work happens in [Diffinitely](https://github.com/dkomeza/diffinitely),
 alongside the milestones above. It follows
 [what Diffinitely could do differently](ai-development-stack.md#what-diffinitely-could-do-differently).
 Today's fail-safe approval rules stay in force throughout.
+
+The [reading page](trials/2026-12-23-pr-reading-page.md) also belongs to
+Diffinitely. It helps the owner read a PR and doesn't change the reviewer.
+Its first version works but isn't merged yet.
 
 ### D1. Build a replay set
 

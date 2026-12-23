@@ -39,6 +39,11 @@ actual code and existing product promises:
   push back, and do not ask the owner to settle facts the codebase already
   answers.
 
+If the request is one step of a bigger plan, find what the whole plan
+depends on, such as whether anyone will want the result. If nobody has
+tested that and this step won't, suggest the cheapest way to find out
+first. A mock-up or one case done by hand is often enough.
+
 ## 2. Define the promised behaviour (solution-free)
 
 Keep this section self-contained and free of internal files, symbols, or
@@ -95,8 +100,10 @@ above:
 
 ## Output structure
 
-Aim for a short, scannable reply a maintainer can read in a minute or two —
-cut repetition across sections.
+Keep the reply under about 600 words, so a maintainer can read it in a
+minute or two. If it runs over, cut details you can decide yourself. Write
+for someone who hasn't read the code or the design notes today: say what a
+thing is before you use its internal name.
 
 1. **Premise check** *(lead with this when a fix or diagnosis was proposed;
    1–2 sentences if sound, concrete trace if flawed; omit if none was
